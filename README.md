@@ -46,20 +46,20 @@
 **单机模式体验：**
 
 1. 下载源码。
-2. 直接在现代浏览器中双击打开 `index.html` 或 `k.html` 即可游玩单机模式。
+2. 直接在现代浏览器中双击打开 `index.html` 即可游玩单机模式。
 
 **联机模式（多人合作）部署：**
 多人联机功能依赖 Firebase Realtime Database。
 
 1. 在 [Firebase 控制台](https://console.firebase.google.com/) 创建一个 Web 项目。
 2. 启用 **Authentication** (匿名登录) 和 **Realtime Database**。
-3. 如果您有自己的 Firebase 配置，请在 `k.html` 中替换 `__firebase_config` 变量的值；否则代码将尝试使用默认提供的演示数据库。
+3. 如果您有自己的 Firebase 配置，请在 `index.html` 中替换 `__firebase_config` 变量的值；否则代码将尝试使用默认提供的演示数据库。
 4. 将文件部署到任何静态服务器（如 GitHub Pages, Vercel, Netlify 或本地 Nginx Server），即可解锁完整的“双人合作”功能。
 
 ---
 
 ## 📦 目录结构
-* `k.html` - 游戏主程序，包含所有 HTML 结构、Canvas 渲染引擎、音频合成代码、Firebase 联机逻辑及游戏核心循环。
+* `index.html` - 游戏主程序（单文件），包含所有 HTML 结构、Canvas 渲染引擎、音频合成代码、Firebase 联机逻辑及游戏核心循环。
 
 ## 🔧 开发与贡献
 
